@@ -1,0 +1,15 @@
+.DS_Store
+*.log
+bin/
+dist/
+tmp/
+coverage.out
+
+# Env files
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+
